@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeighLess4Less | Thoughtful Weight Loss Care</title>
+<meta name="description" content="Physician-guided weight loss with transparent pricing. A refined approach to lasting results.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1c1917;
+  --ink-soft: #44403c;
+  --stone: #f5f5f4;
+  --stone-dark: #e7e5e4;
+  --accent: #0f766e;
+  --accent-deep: #115e59;
+  --gold: #a16207;
+  --white: #ffffff;
+  --radius: 4px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', system-ui, sans-serif; color: var(--ink); background: var(--white); line-height: 1.6; font-weight: 400; }
+h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; letter-spacing: -0.02em; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
+img { max-width: 100%; height: auto; display: block; }
+
+.header { padding: 28px 0; border-bottom: 1px solid var(--stone-dark); }
+.header .container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 600; letter-spacing: -0.01em; }
+.logo span { color: var(--accent); }
+nav { display: flex; gap: 36px; align-items: center; }
+nav a { text-decoration: none; color: var(--ink-soft); font-size: 0.95rem; font-weight: 500; letter-spacing: 0.01em; }
+nav a:hover { color: var(--ink); }
+.btn { display: inline-block; padding: 14px 28px; font-weight: 500; text-decoration: none; font-size: 0.95rem; letter-spacing: 0.02em; transition: all 0.2s; }
+.btn-primary { background: var(--accent); color: white; }
+.btn-primary:hover { background: var(--accent-deep); }
+.btn-outline { border: 1px solid var(--ink); color: var(--ink); background: transparent; }
+.btn-outline:hover { background: var(--ink); color: white; }
+.btn-large { padding: 16px 36px; }
+
+.hero { padding: 100px 0 80px; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 80px; align-items: center; }
+.hero h1 { font-size: 4.2rem; line-height: 0.95; margin-bottom: 24px; color: var(--ink); }
+.lead { font-size: 1.2rem; color: var(--ink-soft); margin-bottom: 40px; max-width: 480px; line-height: 1.7; }
+.hero-cta { display: flex; gap: 16px; margin-bottom: 48px; }
+.trust-line { font-size: 0.9rem; color: var(--ink-soft); letter-spacing: 0.02em; }
+.trust-line span { margin-right: 24px; }
+.hero-image img { width: 100%; height: 520px; object-fit: cover; }
+
+.section { padding: 100px 0; }
+.section-alt { background: var(--stone); }
+.section-header { text-align: center; margin-bottom: 64px; }
+.section-header h2 { font-size: 3rem; margin-bottom: 16px; }
+.section-header p { color: var(--ink-soft); font-size: 1.1rem; max-width: 520px; margin: 0 auto; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+.step-number { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; color: var(--accent); margin-bottom: 16px; display: block; }
+.step h3 { font-size: 1.6rem; margin-bottom: 12px; }
+.step p { color: var(--ink-soft); }
+
+.benefits-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.benefits-list { list-style: none; }
+.benefits-list li { padding: 20px 0; border-bottom: 1px solid var(--stone-dark); }
+.benefits-list li:last-child { border-bottom: none; }
+.benefits-list strong { display: block; font-size: 1.15rem; margin-bottom: 4px; font-weight: 600; }
+.benefits-list span { color: var(--ink-soft); }
+.benefit-image img { width: 100%; height: 460px; object-fit: cover; }
+
+.pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 860px; margin: 0 auto; }
+.pricing-card { border: 1px solid var(--stone-dark); padding: 40px 36px; background: white; }
+.pricing-card.featured { border-color: var(--accent); }
+.pricing-card h3 { font-size: 1.8rem; margin-bottom: 8px; }
+.price { font-family: 'Cormorant Garamond', serif; font-size: 3.5rem; margin: 24px 0 8px; }
+.price span { font-size: 1.2rem; color: var(--ink-soft); font-family: 'Inter', sans-serif; }
+.pricing-card ul { list-style: none; margin: 28px 0 36px; }
+.pricing-card li { padding: 8px 0; color: var(--ink-soft); font-size: 0.95rem; }
+.pricing-note { text-align: center; font-size: 0.85rem; color: var(--ink-soft); margin-top: 40px; max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+
+.qualify-box { max-width: 520px; margin: 0 auto; background: white; padding: 48px; border: 1px solid var(--stone-dark); }
+.form-row { margin-bottom: 24px; }
+.form-row label { display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px; color: var(--ink-soft); }
+.form-row input, .form-row select { width: 100%; padding: 12px 14px; border: 1px solid var(--stone-dark); font-size: 1rem; font-family: inherit; }
+.form-row input:focus, .form-row select:focus { outline: none; border-color: var(--accent); }
+
+.faq-list details { border-bottom: 1px solid var(--stone-dark); padding: 20px 0; }
+.faq-list summary { font-weight: 500; cursor: pointer; font-size: 1.1rem; }
+.faq-list p { margin-top: 12px; color: var(--ink-soft); }
+
+.footer { padding: 80px 0 40px; background: var(--ink); color: #d6d3d1; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+.footer h4 { color: white; font-family: 'Inter', sans-serif; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 16px; font-weight: 500; }
+.footer a { display: block; color: #a8a29e; text-decoration: none; margin-bottom: 8px; font-size: 0.95rem; }
+.footer a:hover { color: white; }
+.disclaimer { font-size: 0.8rem; line-height: 1.6; color: #78716c; max-width: 720px; margin-bottom: 24px; }
+.copyright { font-size: 0.8rem; color: #57534e; }
+
+@media (max-width: 900px) {
+  .hero-grid, .benefits-grid, .pricing-grid, .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero h1 { font-size: 3rem; }
+  .steps { grid-template-columns: 1fr; }
+  nav { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="logo">WeighLess<span>4Less</span></div>
+    <nav>
+      <a href="#approach">Approach</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#qualify">Get Started</a>
+    </nav>
+    <a href="#qualify" class="btn btn-primary">Check Eligibility</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <h1>Thoughtful weight loss.<br>Clear pricing.</h1>
+        <p class="lead">Physician-guided care with transparent monthly costs. No membership fees. Just the treatment that fits you.</p>
+        <div class="hero-cta">
+          <a href="#qualify" class="btn btn-primary btn-large">See if you qualify</a>
+          <a href="#pricing" class="btn btn-outline btn-large">View pricing</a>
+        </div>
+        <div class="trust-line">
+          <span>Licensed providers</span>
+          <span>No membership</span>
+          <span>Ships to most states</span>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="Calm wellness">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="approach" class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>A simple process</h2>
+      <p>Three steps from assessment to treatment.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-number">01</span>
+        <h3>Complete your assessment</h3>
+        <p>Answer a few questions about your health goals and history. Takes about 5 minutes.</p>
+      </div>
+      <div class="step">
+        <span class="step-number">02</span>
+        <h3>Provider review</h3>
+        <p>A licensed clinician reviews your information and determines if treatment is appropriate.</p>
+      </div>
+      <div class="step">
+        <span class="step-number">03</span>
+        <h3>Medication ships</h3>
+        <p>If approved, your medication is prepared and shipped directly to you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="benefits-grid">
+      <div>
+        <h2 style="font-size:3rem; margin-bottom:32px;">Care without the noise</h2>
+        <ul class="benefits-list">
+          <li><strong>Transparent pricing</strong><span>Starting at $99/month for compounded options. No hidden fees.</span></li>
+          <li><strong>Licensed oversight</strong><span>Every plan is reviewed by a U.S.-licensed provider.</span></li>
+          <li><strong>No membership required</strong><span>Pay only for the medication and care you receive.</span></li>
+          <li><strong>Ongoing support</strong><span>Follow-up available as your treatment progresses.</span></li>
+        </ul>
+      </div>
+      <div class="benefit-image">
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=800&q=80" alt="Medical care">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>Clear pricing</h2>
+      <p>Starting prices for compounded medications. Final cost depends on your prescribed dose.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>Compounded Semaglutide</h3>
+        <div class="price">$99<span>/month</span></div>
+        <ul>
+          <li>Starting dose pricing</li>
+          <li>Provider review included</li>
+          <li>Ships from licensed pharmacy</li>
+        </ul>
+        <a href="#qualify" class="btn btn-primary" style="width:100%; text-align:center;">Get started</a>
+      </div>
+      <div class="pricing-card featured">
+        <h3>Compounded Tirzepatide</h3>
+        <div class="price">$149<span>/month</span></div>
+        <ul>
+          <li>Starting dose pricing</li>
+          <li>Provider review included</li>
+          <li>Ships from licensed pharmacy</li>
+        </ul>
+        <a href="#qualify" class="btn btn-primary" style="width:100%; text-align:center;">Get started</a>
+      </div>
+    </div>
+    <p class="pricing-note">Prices shown are starting rates for compounded medications prepared by licensed pharmacies. Brand-name options may be available at different pricing. Your provider determines what is medically appropriate. No membership fee.</p>
+  </div>
+</section>
+
+<section id="qualify" class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Check eligibility</h2>
+      <p>Answer a few questions. A provider will review your responses.</p>
+    </div>
+    <div class="qualify-box">
+      <form onsubmit="handleQualify(event)">
+        <div class="form-row">
+          <label>What is your primary goal?</label>
+          <select required>
+            <option value="">Select</option>
+            <option>Lose weight</option>
+            <option>Maintain weight</option>
+            <option>Improve metabolic health</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>Current weight (lbs)</label>
+          <input type="number" required min="80" max="500">
+        </div>
+        <div class="form-row">
+          <label>Height (inches)</label>
+          <input type="number" required min="48" max="84">
+        </div>
+        <button type="submit" class="btn btn-primary btn-large" style="width:100%; text-align:center;">Continue</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>Questions</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Are these medications FDA-approved?</summary>
+        <p>Compounded semaglutide and tirzepatide are prepared by licensed compounding pharmacies and are not FDA-approved. Your provider will determine whether a compounded or brand-name option is appropriate.</p>
+      </details>
+      <details>
+        <summary>Who reviews my information?</summary>
+        <p>A U.S.-licensed healthcare provider reviews every assessment and decides whether treatment is medically appropriate.</p>
+      </details>
+      <details>
+        <summary>What is the cost?</summary>
+        <p>Starting prices for compounded options begin at $99 per month. There is no membership fee. Final pricing depends on the medication and dose prescribed.</p>
+      </details>
+      <details>
+        <summary>Is this available where I live?</summary>
+        <p>Service is available in most U.S. states, subject to provider licensing and pharmacy shipping rules.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">WeighLess<span>4Less</span></div>
+        <p style="margin-top:16px; max-width:280px;">Physician-guided weight loss with clear pricing.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">Approach</a>
+        <a href="#">Pricing</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Telehealth Consent</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p>WeighLess4Less connects individuals with independent licensed healthcare providers. We do not practice medicine. Compounded medications are not FDA-approved and may not be appropriate for everyone. Results vary. This site does not constitute medical advice. Speak with a qualified provider about risks, benefits, and alternatives.</p>
+    </div>
+    <div class="copyright">© 2026 WeighLess4Less</div>
+  </div>
+</footer>
+
+<script>
+function handleQualify(e) {
+  e.preventDefault();
+  alert("Thank you. In the full experience this continues to a complete medical intake reviewed by a licensed provider.");
+}
+</script>
+</body>
+</html>
